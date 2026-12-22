@@ -35,7 +35,7 @@ min.cells = 3
 min.features = 200
 nFeature_RNA > 200
 nFeature_RNA < 6000
-percent.mt < 15
+percent.mt < 10
 ```
 
 ## Dimensional reduction and clustering parameters
@@ -43,7 +43,7 @@ percent.mt < 15
 ```text
 Variable genes = 3000
 PCA dimensions = 1:30
-Resolution = 0.5
+Resolution = 0.8
 UMAP dimensions = 1:30
 ```
 
